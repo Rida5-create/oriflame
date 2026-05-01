@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skincare | Oriflame Cosmetics</title>
+    <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+        <header class="main-header">
+        <div class="top-banner">
+            <span class="discount-tag">10% OFF</span>
+            GET 10% OFF YOUR FIRST ORDER! | BECOME A BRAND PARTNER | FREE SHIPPING ON ORDERS ABOVE RS. 2000
+        </div>
+        <nav class="navbar">
+            <div class="nav-main-row">
+                <div class="nav-left">
+                    <button class="mobile-menu-btn" style="background: none; border: none; font-size: 1.2rem; cursor: pointer;"><i class="fas fa-bars"></i></button>
+                    <a href="index.html" class="logo">
+                        <h1>ORIFLAME</h1>
+                        <span class="logo-sub">SWEDEN</span>
+                    </a>
+                </div>
+                <div class="nav-center-search">
+                    <div class="capsule-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search 1000+ beauty and nutrition products...">
+                    </div>
+                </div>
+                <div class="nav-right-actions">
+                    <i class="fas fa-gift gift-icon"></i>
+                    <a href="register.html" class="nav-action-link">Become a Member</a>
+                    <div class="user-dropdown-container">
+                        <a href="login.html" class="user-icon-link nav-action-link"><i class="far fa-user"></i> Sign In</a>
+                        <div class="user-dropdown">
+                            <a href="login.html">Sign In</a>
+                            <a href="register.html">Register</a>
+                            <a href="account.html">My Account</a>
+                        </div>
+                    </div>
+                    <a href="wishlist.html" class="nav-action-link"><i class="far fa-heart"></i></a>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+            <div class="nav-category-row">
+                <ul class="nav-links">
+                    <li><a href="skincare.html" id="link-skincare" class="active">Skincare</a></li>
+                    <li><a href="makeup.html" id="link-makeup">Makeup</a></li>
+                    <li><a href="fragrance.html" id="link-fragrance">Fragrance</a></li>
+                    <li><a href="bath-body.html" id="link-bath-body">Bath & Body</a></li>
+                    <li><a href="hair.html" id="link-hair">Hair</a></li>
+                    <li><a href="wellness.html" id="link-wellness">Wellness</a></li>
+                    <li><a href="offers.html" id="link-offers" class="sale-link">Offers</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="category-header" style="background: var(--secondary-color); padding: 4rem 2rem; text-align: center;">
+        <h2 style="font-size: 2.5rem; text-transform: uppercase; letter-spacing: 2px;">Skincare</h2>
+        <p style="color: var(--text-light); max-width: 600px; margin: 1rem auto;">Advanced scientific solutions and nature-inspired ingredients for healthy, beautiful skin.</p>
+    </div>
+
+    <section class="products-section">
+        <div class="product-grid" id="product-grid">
+            <!-- Skincare products will be injected here via JavaScript -->
+        </div>
+    </section>
+
+    <footer>
+        <!-- Footer content remains same -->
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>About Oriflame</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Vision</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Discover</h4>
+                <ul>
+                    <li><a href="#">Beauty Edit</a></li>
+                    <li><a href="#">eCatalogue</a></li>
+                    <li><a href="#">Brand Partners</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Oriflame Cosmetics. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCategoryProducts('Skincare');
+        });
+    </script>
+</body>
+</html>
+

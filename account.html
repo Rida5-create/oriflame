@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | Oriflame Cosmetics</title>
+    <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .account-container {
+            max-width: 1000px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+        }
+        .account-sidebar {
+            background: var(--secondary-color);
+            padding: 2rem;
+            border-radius: 8px;
+            height: fit-content;
+        }
+        .account-sidebar ul {
+            list-style: none;
+        }
+        .account-sidebar li {
+            margin-bottom: 1rem;
+        }
+        .account-sidebar a {
+            color: var(--text-dark);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition);
+        }
+        .account-sidebar a:hover, .account-sidebar a.active {
+            color: var(--primary-color);
+        }
+        .account-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .account-header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1rem;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .save-btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+        <header class="main-header">
+        <div class="top-banner">
+            <span class="discount-tag">10% OFF</span>
+            GET 10% OFF YOUR FIRST ORDER! | BECOME A BRAND PARTNER | FREE SHIPPING ON ORDERS ABOVE RS. 2000
+        </div>
+        <nav class="navbar">
+            <div class="nav-main-row">
+                <div class="nav-left">
+                    <button class="mobile-menu-btn" style="background: none; border: none; font-size: 1.2rem; cursor: pointer;"><i class="fas fa-bars"></i></button>
+                    <a href="index.html" class="logo">
+                        <h1>ORIFLAME</h1>
+                        <span class="logo-sub">SWEDEN</span>
+                    </a>
+                </div>
+                <div class="nav-center-search">
+                    <div class="capsule-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search 1000+ beauty and nutrition products...">
+                    </div>
+                </div>
+                <div class="nav-right-actions">
+                    <i class="fas fa-gift gift-icon"></i>
+                    <a href="register.html" class="nav-action-link">Become a Member</a>
+                    <div class="user-dropdown-container">
+                        <a href="login.html" class="user-icon-link nav-action-link"><i class="far fa-user"></i> Sign In</a>
+                        <div class="user-dropdown">
+                            <a href="login.html">Sign In</a>
+                            <a href="register.html">Register</a>
+                            <a href="account.html">My Account</a>
+                        </div>
+                    </div>
+                    <a href="wishlist.html" class="nav-action-link"><i class="far fa-heart"></i></a>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+            <div class="nav-category-row">
+                <ul class="nav-links">
+                    <li><a href="skincare.html" id="link-skincare">Skincare</a></li>
+                    <li><a href="makeup.html" id="link-makeup">Makeup</a></li>
+                    <li><a href="fragrance.html" id="link-fragrance">Fragrance</a></li>
+                    <li><a href="bath-body.html" id="link-bath-body">Bath & Body</a></li>
+                    <li><a href="hair.html" id="link-hair">Hair</a></li>
+                    <li><a href="wellness.html" id="link-wellness">Wellness</a></li>
+                    <li><a href="offers.html" id="link-offers" class="sale-link">Offers</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="account-container">
+        <div class="account-sidebar">
+            <ul>
+                <li><a href="account.html" class="active"><i class="far fa-user-circle"></i> Profile Settings</a></li>
+                <li><a href="orders.html"><i class="fas fa-box"></i> My Orders</a></li>
+                <li><a href="wishlist.html"><i class="far fa-heart"></i> Wishlist</a></li>
+                <li><a href="addresses.html"><i class="fas fa-map-marker-alt"></i> Addresses</a></li>
+                <li><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </div>
+        <div class="account-content">
+            <div class="account-header">
+                <h2>Account Settings</h2>
+                <p>Manage your personal information and preferences.</p>
+            </div>
+            <form id="profileForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" value="Rida">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" value="Khan">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" value="rida@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" value="+92 300 1234567">
+                </div>
+                <button type="submit" class="save-btn">Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('profileForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Account settings updated successfully!');
+        });
+    </script>
+</body>
+</html>
+
